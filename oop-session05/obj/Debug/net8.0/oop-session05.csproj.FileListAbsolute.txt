@@ -1,0 +1,14 @@
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\bin\Debug\net8.0\oop-session05.exe
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\bin\Debug\net8.0\oop-session05.deps.json
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\bin\Debug\net8.0\oop-session05.runtimeconfig.json
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\bin\Debug\net8.0\oop-session05.dll
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\bin\Debug\net8.0\oop-session05.pdb
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\obj\Debug\net8.0\oop-session05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\obj\Debug\net8.0\oop-session05.AssemblyInfoInputs.cache
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\obj\Debug\net8.0\oop-session05.AssemblyInfo.cs
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\obj\Debug\net8.0\oop-session05.csproj.CoreCompileInputs.cache
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\obj\Debug\net8.0\oop-session05.dll
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\obj\Debug\net8.0\refint\oop-session05.dll
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\obj\Debug\net8.0\oop-session05.pdb
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\obj\Debug\net8.0\oop-session05.genruntimeconfig.cache
+C:\Users\soedy\Desktop\Tawjeh Round 2\oop-session05\oop-session05\obj\Debug\net8.0\ref\oop-session05.dll
